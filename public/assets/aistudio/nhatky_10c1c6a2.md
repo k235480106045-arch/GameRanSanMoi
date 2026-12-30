@@ -55,44 +55,54 @@ Viết bằng tiếng Việt, gồm:
 
 Em tải Android Studio, Git và các thành phần SDK.
 
-<img src="images/00-tai-android-studio.png" width="700">
+<<img width="1878" height="925" alt="00-tai-android-studio" src="https://github.com/user-attachments/assets/2b4aba3b-7e01-4b32-9402-ff8ace044156" />
+>
 
-<img src="images/00-tai-git.png" width="700">
+<<img width="1876" height="915" alt="00-tai-git" src="https://github.com/user-attachments/assets/0714f672-2437-49b5-8275-ddbbbec0e085" />
+>
 
-<img src="images/00-cai-dat-sdk.png" width="700">
+<<img width="897" height="672" alt="00-cai-dat-sdk" src="https://github.com/user-attachments/assets/5bceb2cb-4dfa-47f6-9b71-b0e6231c7af3" />
+>
 
 ## 4. Sinh mã nguồn bằng Google AI Studio
 
 Em chọn "Build an Android app", đính kèm file prompt và cho AI Studio sinh mã.
 
-<img src="images/02-aistudio-sinh-code.png" width="700">
+<<img width="1873" height="922" alt="02-aistudio-sinh-code" src="https://github.com/user-attachments/assets/363f4976-e93e-43e9-8ca6-683ba22b8697" />
+>
 
 Sau đó em yêu cầu chỉnh sửa thêm. AI Studio bổ sung 6 loại rắn mở khóa theo điểm cao. Em tiếp tục yêu cầu: điểm mở khóa chỉ tính trong một lần chơi, cứ ăn 5 quả nhỏ thì có 1 quả to (quả nhỏ 5 điểm, quả to 10 điểm), đổi mốc nhận rắn mới thành 100, 200.
 
-<img src="images/02-aistudio-chinh-sua.png" width="700">
+<<img width="1877" height="912" alt="02-aistudio-chinh-sua" src="https://github.com/user-attachments/assets/c32489a0-914d-45a9-940a-5cd605fb8263" />
+>
 
 ## 5. Đưa mã nguồn lên GitHub
 
 Em dùng chức năng GitHub sync của AI Studio, repo `k235480106045-arch/GameRanSanMoi`.
 
-<img src="images/03-push-github.png" width="700">
+<<img width="1879" height="918" alt="03-push-github" src="https://github.com/user-attachments/assets/bf2c761a-cfdc-4934-86e9-9f0924a11562" />
+>
 
 ## 6. Clone và biên dịch bằng Android Studio
 
 Em clone repo về Android Studio và chờ Gradle đồng bộ.
 
-<img src="images/04-clone-android-studio.png" width="700">
+<<img width="1385" height="979" alt="04-clone-android-studio" src="https://github.com/user-attachments/assets/1296a313-a3a2-4001-bcfc-0d4cf0ba4619" />
+>
 
 Build APK thành công (Gradle build xong sau khoảng 2 phút).
 
-<img src="images/04-android-studio-build.png" width="700">
+<<img width="1919" height="1079" alt="04-android-studio-build" src="https://github.com/user-attachments/assets/1d805e9e-72a4-4f69-bd42-d5deb85c766e" />
+>
 
 ## 7. Chạy thử ứng dụng
 
 Máy ảo của Android Studio (Medium Phone API 37.0) không khởi động được vì ổ C: không đủ dung lượng:
 
-<img src="images/04-loi-may-ao.png" width="700">
+<<img width="1919" height="1079" alt="04-loi-may-ao" src="https://github.com/user-attachments/assets/6e9ff09b-be29-431a-8b98-5049c7052c67" />
+>
 
 Vì vậy em chạy thử trên máy ảo trong trình duyệt của Google AI Studio. Ảnh dưới là màn hình kết thúc khi rắn đâm vào tường.
 
-<img src="images/05-app-chay-tren-may-ao.png" width="700">
+<<img width="335" height="727" alt="image" src="https://github.com/user-attachments/assets/987e4905-6eea-45f0-91e0-3c6fe1dcdfbd" />
+>
