@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle inner board tile frame -->
+    <path
+        android:fillColor="#FF11261B"
+        android:strokeColor="#FF2E5B42"
+        android:strokeWidth="2"
+        android:pathData="M31,24 L77,24 A7,7 0 0,1 84,31 L84,77 A7,7 0 0,1 77,84 L31,84 A7,7 0 0,1 24,77 L24,31 A7,7 0 0,1 31,24 Z" />
+
+    <!-- Snake body: bold bright green coiled path -->
+    <path
+        android:strokeColor="#FF4ADE80"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M34,70 L56,70 L56,55 L34,55 L34,39 L55,39" />
+
+    <!-- Darker green snake head facing right -->
+    <path
+        android:fillColor="#FF15803D"
+        android:pathData="M53,31 L63,31 A5,5 0 0,1 68,36 L68,42 A5,5 0 0,1 63,47 L53,47 A5,5 0 0,1 48,42 L48,36 A5,5 0 0,1 53,31 Z" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FFF0FDF4"
+        android:pathData="M62,33.5 A2.2,2.2 0 1,0 62,37.9 A2.2,2.2 0 1,0 62,33.5 Z" />
+    <path
+        android:fillColor="#FFF0FDF4"
+        android:pathData="M62,40.1 A2.2,2.2 0 1,0 62,44.5 A2.2,2.2 0 1,0 62,40.1 Z" />
+    <path
+        android:fillColor="#FF0A1410"
+        android:pathData="M62.8,34.7 A1.0,1.0 0 1,0 62.8,36.7 A1.0,1.0 0 1,0 62.8,34.7 Z" />
+    <path
+        android:fillColor="#FF0A1410"
+        android:pathData="M62.8,41.3 A1.0,1.0 0 1,0 62.8,43.3 A1.0,1.0 0 1,0 62.8,41.3 Z" />
+
+    <!-- Red food apple/berry -->
+    <path
+        android:fillColor="#FFEF4444"
+        android:pathData="M73,63.5 A6.5,6.5 0 1,0 73,76.5 A6.5,6.5 0 1,0 73,63.5 Z" />
+    <path
+        android:fillColor="#FFFCA5A5"
+        android:pathData="M70.8,65.8 A2,2 0 1,0 70.8,69.8 A2,2 0 1,0 70.8,65.8 Z" />
+    <path
+        android:fillColor="#FF22C55E"
+        android:pathData="M73,63 C74,60 77,59 78.5,60 C77.5,62.5 75,63.5 73,63 Z" />
+</vector>

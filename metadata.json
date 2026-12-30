@@ -1,0 +1,6 @@
+{
+  "name": "Rắn săn mồi",
+  "description": "Trò chơi Rắn săn mồi cổ điển chạy hoàn toàn offline với 3 mức độ Dễ, Vừa, Khó, điều khiển bằng nút mũi tên hoặc vuốt và lưu điểm cao theo từng mức độ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
