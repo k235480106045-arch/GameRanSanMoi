@@ -54,6 +54,6 @@ Các chức năng hiện có trong mã nguồn:
 
 - **Tác giả:** Chu Đặng Trung Long
 - **Mã sinh viên:** K25480106045
-- **Lớp:** 59KMT
+- **Lớp:** 59KTP.K01
 - **Học phần:** Phát triển ứng dụng trên thiết bị di động (Android)
 - **Mã học phần:** TEE0419
